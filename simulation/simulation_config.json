@@ -1,0 +1,273 @@
+{
+ "status": "SIMULATED questionnaire answers; not collected from anyone",
+ "version": "1.0",
+ "sources": {
+  "effect sizes, sex differences, quartiles": "10.1177/13623613251347740 (Figures 2 and 3)",
+  "correlations, Cronbach alpha": "10.1186/s13229-021-00445-7 (Tables 3 and 4)"
+ },
+ "people": "age 16+, AD/ASD/CON, socBrain and femaleASD, IQ >= 70, one recording per person",
+ "published_targets": {
+  "SOC": {
+   "d": 1.05,
+   "alpha": 0.94,
+   "sex_d_nonautistic": 0.0,
+   "sex_d_autistic": 0.2,
+   "quartiles_nonautistic": [
+    15,
+    22,
+    28
+   ],
+   "quartiles_autistic": [
+    25,
+    30,
+    33
+   ]
+  },
+  "COM": {
+   "d": 1.32,
+   "alpha": 0.83,
+   "sex_d_nonautistic": -0.48,
+   "sex_d_autistic": 0.0,
+   "quartiles_nonautistic": [
+    11,
+    14,
+    18
+   ],
+   "quartiles_autistic": [
+    18,
+    22,
+    26
+   ]
+  },
+  "REP": {
+   "d": 1.23,
+   "alpha": 0.84,
+   "sex_d_nonautistic": -0.3,
+   "sex_d_autistic": 0.25,
+   "quartiles_nonautistic": [
+    14,
+    19,
+    24
+   ],
+   "quartiles_autistic": [
+    24,
+    28,
+    31
+   ]
+  },
+  "SEN": {
+   "d": 1.36,
+   "alpha": 0.83,
+   "sex_d_nonautistic": 0.17,
+   "sex_d_autistic": 0.74,
+   "quartiles_nonautistic": [
+    14,
+    19,
+    24
+   ],
+   "quartiles_autistic": [
+    24,
+    29,
+    32
+   ]
+  },
+  "RIG": {
+   "d": 1.04,
+   "alpha": 0.81,
+   "sex_d_nonautistic": -0.15,
+   "sex_d_autistic": 0.19,
+   "quartiles_nonautistic": [
+    19,
+    23,
+    27
+   ],
+   "quartiles_autistic": [
+    26,
+    29,
+    32
+   ]
+  },
+  "CAM": {
+   "d": 1.29,
+   "alpha": 0.84,
+   "sex_d_nonautistic": -0.14,
+   "sex_d_autistic": 0.45,
+   "quartiles_nonautistic": [
+    15,
+    19,
+    23
+   ],
+   "quartiles_autistic": [
+    23,
+    27,
+    31
+   ]
+  }
+ },
+ "published_correlations": {
+  "SOC-SEN": 0.35,
+  "SOC-REP": 0.294,
+  "SEN-REP": 0.448,
+  "SOC-COM": 0.427,
+  "SEN-COM": 0.369,
+  "REP-COM": 0.401,
+  "SOC-RIG": 0.256,
+  "SEN-RIG": 0.435,
+  "REP-RIG": 0.482,
+  "COM-RIG": 0.36,
+  "SOC-CAM": 0.549,
+  "SEN-CAM": 0.444,
+  "REP-CAM": 0.514,
+  "COM-CAM": 0.462,
+  "RIG-CAM": 0.417
+ },
+ "item_parameters": {
+  "SOC": {
+   "centre": -0.0466,
+   "width": 0.70166,
+   "loading": 0.86048,
+   "shift": 0.94018,
+   "sex_nonautistic": 0.0,
+   "sex_autistic": 0.18896
+  },
+  "COM": {
+   "centre": 0.85218,
+   "width": 0.84,
+   "loading": 0.66823,
+   "shift": 0.96794,
+   "sex_nonautistic": -0.3589,
+   "sex_autistic": -0.0
+  },
+  "REP": {
+   "centre": 0.18772,
+   "width": 0.66027,
+   "loading": 0.67983,
+   "shift": 0.90637,
+   "sex_nonautistic": -0.22406,
+   "sex_autistic": 0.19103
+  },
+  "SEN": {
+   "centre": 0.20324,
+   "width": 0.64307,
+   "loading": 0.66988,
+   "shift": 1.01901,
+   "sex_nonautistic": 0.12587,
+   "sex_autistic": 0.56338
+  },
+  "RIG": {
+   "centre": -0.25679,
+   "width": 0.79656,
+   "loading": 0.64094,
+   "shift": 0.74575,
+   "sex_nonautistic": -0.10722,
+   "sex_autistic": 0.13989
+  },
+  "CAM": {
+   "centre": 0.2284,
+   "width": 0.80576,
+   "loading": 0.68153,
+   "shift": 0.9557,
+   "sex_nonautistic": -0.10451,
+   "sex_autistic": 0.34005
+  }
+ },
+ "trait_correlation": [
+  [
+   1.0,
+   0.51416,
+   0.34117,
+   0.40468,
+   0.29864,
+   0.62692
+  ],
+  [
+   0.51416,
+   1.0,
+   0.4683,
+   0.49594,
+   0.44393,
+   0.56223
+  ],
+  [
+   0.34117,
+   0.4683,
+   1.0,
+   0.56671,
+   0.58598,
+   0.61325
+  ],
+  [
+   0.40468,
+   0.49594,
+   0.56671,
+   1.0,
+   0.54783,
+   0.54673
+  ],
+  [
+   0.29864,
+   0.44393,
+   0.58598,
+   0.54783,
+   1.0,
+   0.50592
+  ],
+  [
+   0.62692,
+   0.56223,
+   0.61325,
+   0.54673,
+   0.50592,
+   1.0
+  ]
+ ],
+ "age_effect": 0,
+ "iq_effect": 0,
+ "strengths": [
+  0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "n_repeats": 200,
+ "seed": 20261225,
+ "eeg_link": {
+  "main": 0.0,
+  "sensitivity": 0.2,
+  "eeg_index": "minus mean relative alpha over 13 regions, z-scored inside each study and diagnosis"
+ },
+ "team_choices": [
+  "P25 and P26 behave like the other Routine & Structure items",
+  "P27-P37 are not simulated: no published effect sizes",
+  "no missing answers",
+  "items of one scale are equally difficult"
+ ],
+ "analysis_plan": {
+  "inputs": {
+   "base": [
+    "age",
+    "sex",
+    "log epochs",
+    "share of channels kept"
+   ],
+   "EEG": "base + EEG",
+   "test": "base + test",
+   "both": "base + EEG + test"
+  },
+  "EEG_features": "mean relative alpha and mean relative low gamma over 13 regions",
+  "test_features": "the six scale scores",
+  "models": {
+   "main": "logistic regression (L2)",
+   "comparison": [
+    "linear SVM",
+    "RBF SVM",
+    "MLP"
+   ]
+  },
+  "validation": "nested cross-validation 5 x 3, same splits for all inputs",
+  "metric": "AUC inside each study, then the mean",
+  "main_question": "AUC(both) - AUC(test) at each strength",
+  "EEG_adds_nothing_if": "mean gain below 0.01"
+ }
+}
