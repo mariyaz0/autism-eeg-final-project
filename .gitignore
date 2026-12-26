@@ -1,0 +1,7 @@
+# downloaded data and files the notebooks write themselves
+autismBiomarkersAllData*.csv
+biomarker_tools.py
+questionnaire_sim.py
+results/
+.ipynb_checkpoints/
+__pycache__/
